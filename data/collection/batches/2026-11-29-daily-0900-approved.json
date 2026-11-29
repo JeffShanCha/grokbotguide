@@ -1,0 +1,177 @@
+{
+  "id": "2026-11-29-daily-0900-approved",
+  "collected_at": "2026-11-29",
+  "timezone": "Asia/Shanghai",
+  "review_status_zh": "用户已批准：仅收录推荐条目并发布",
+  "recommended_ids": [
+    "study-grokbot-issue-28-event-triggers",
+    "study-grokbot-issue-29-privacy-cleanup"
+  ],
+  "counts": {
+    "evaluated": 2,
+    "recommended": 2,
+    "new": 2,
+    "updates": 0,
+    "duplicates": 0,
+    "hold": 0,
+    "excluded": 0
+  },
+  "counting_note_zh": "详细评估2项：建议收录2、重复0、待核验0、排除0；其中11月28日中英文译文合并为同一条目。仅建议项进入collect预览。",
+  "baseline": {
+    "head": "aa46053091cfa6ffffa6bc05f3850fd05c0535aa",
+    "resource_count": 368,
+    "resources_sha256": "a2ef9231bc79ac23ae026300e5133c892d2c0d0072d985f9f95f692259746714"
+  },
+  "source_handoff": {
+    "provider": "Grok Bot 铁柱",
+    "expected_filename": "x-incremental-2026-11-29.json",
+    "status": "blocked-mac-locked",
+    "reason_zh": "只读查看铁柱附件仍受Mac锁屏阻塞；未读取附件、未发送消息、未重新扫描X或调用付费API。",
+    "received_today": false,
+    "message_sent": false,
+    "x_rescan": false,
+    "paid_api_used": false
+  },
+  "deduplicated_before_collect": [
+    {
+      "url": "https://studygrokbot.com/zh/issues/2026-11-28/",
+      "existing_id": null,
+      "reason": "Study GrokBot 11月28日中文页是对应英文原文的翻译，合并在同一条英文原文记录，不拆分重复作品。"
+    }
+  ],
+  "discovery": [
+    "公开检索官方文档、GitHub、X公开搜索结果、Reddit、YouTube、公开中文社区及作者教程；发现两个可由原文与现行官方文档交叉核对的Study GrokBot英文教程。",
+    "11月28日教程的中英文页面为同一作品，按原文英文页面收录一个候选。其社区X引用未独立读取或核验。",
+    "11月29日教程重点 claims 由官方当前文档核对；不采纳或传播未独立核实的X社区引用。",
+    "候选只保存于系统临时目录，collect只运行无写入预览；无页面步骤、外部提示、插件或测试被执行。"
+  ],
+  "candidates": [
+    {
+      "decision": "publish",
+      "reason": "作者将官方例行任务文档中的 Slack 事件触发、Webhook 回执、真实测试副作用及速率限制整理为具体设计指南，附窄化触发条件和排查办法；中英文页面为同一作品，合并一条收录。",
+      "relevance": "有可复用的 Grok Bot Routine 事件触发方法，涉及 Slack、Webhook 和官方例行任务/用量控制。",
+      "verified_via": "page",
+      "resource": {
+        "id": "study-grokbot-issue-28-event-triggers",
+        "url": "https://studygrokbot.com/issues/2026-11-28/",
+        "title": "Slack 事件触发与 Webhook：Grok Bot Routine 的测试和运行限额",
+        "title_en": "Event triggers in GrokBot: Slack triggers, webhooks, and run limits",
+        "author": "Licoy / Study GrokBot",
+        "author_url": "https://github.com/Licoy",
+        "source": "blog",
+        "lang": "en",
+        "published": "2026-11-28",
+        "categories": [
+          "recipes",
+          "advanced",
+          "templates"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Slack",
+          "Webhook"
+        ],
+        "summary_zh": "介绍用窄化的 Slack 条件或 Webhook 事件启动 Routine，解释 Webhook 返回 200 仅代表任务已开始，并整理测试副作用、运行记录及限额。",
+        "summary_en": "Shows how narrow Slack conditions or webhooks can trigger routines, explains that HTTP 200 only means a run started, and covers test side effects, run history and limits.",
+        "verification_note_zh": "2026-11-29读取英文原文全文并核对官方 Skills and routines 文档（2026-11-19更新）中的Slack触发、Webhook字段与200回执、Test副作用、Routine数量/间隔/小时限额。作者给出的电商、手机快捷方式等场景为示例，未实测；中文页面为同篇译文，合并处理；未单独核验该文引用的X社区帖。",
+        "verification_note_en": "Read the full English issue on 2026-11-29 and checked the official Skills and routines documentation (updated 2026-11-19) for Slack triggers, webhook fields and 200 responses, test side effects, and routine/run limits. The shop and shortcut scenarios are examples, not tested results. The Chinese page is a translation of the same work and is merged; cited X community posts were not independently checked.",
+        "status": "alive",
+        "evidence": "editorial",
+        "added": "2026-11-29",
+        "checked_at": "2026-11-29",
+        "collection_batch": "2026-11-29-daily-0900-approved",
+        "tags": [
+          "slack-trigger",
+          "webhook",
+          "routine",
+          "rate-limits"
+        ],
+        "platform": "blog"
+      },
+      "evidence_refs": [
+        {
+          "url": "https://studygrokbot.com/issues/2026-11-28/",
+          "scope": "读取英文原文全文；其中的示例与社区引用未当作实测。"
+        },
+        {
+          "url": "https://studygrokbot.com/zh/issues/2026-11-28/",
+          "scope": "核对同一文章中文翻译用于去重合并，非独立作品。"
+        },
+        {
+          "url": "https://docs.x.ai/grok-bot/skills-routines-and-automations",
+          "scope": "核对Slack触发、Webhook字段与回执、Test副作用及routine运行限制。"
+        }
+      ]
+    },
+    {
+      "decision": "publish",
+      "reason": "文章将官方隐私与安全文档中的共享云电脑边界、连接器令牌处理、不可信外部内容、分享前清理和项目结束清单组织成连贯的实践指南；摘要严格聚焦已由官方文档核验的内容。",
+      "relevance": "帮助配置 Grok Bot 时理解账号内 Bot 之间共享的文件/登录态、连接应用权限范围、提示注入风险和结束项目后的清理步骤。",
+      "verified_via": "page",
+      "resource": {
+        "id": "study-grokbot-issue-29-privacy-cleanup",
+        "url": "https://studygrokbot.com/issues/2026-11-29/",
+        "title": "Grok Bot 共享云电脑的隐私边界与项目收尾清单",
+        "title_en": "Privacy and data in GrokBot: the shared computer, outside content, and cleaning up",
+        "author": "Licoy / Study GrokBot",
+        "author_url": "https://github.com/Licoy",
+        "source": "blog",
+        "lang": "en",
+        "published": "2026-11-29",
+        "categories": [
+          "advanced",
+          "templates"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Gmail",
+          "Slack"
+        ],
+        "summary_zh": "梳理同一账号下各 Bot 共享的云电脑文件与登录态、连接器令牌边界、外部内容应视为数据，以及分享 Bot 和项目结束时的清理清单。",
+        "summary_en": "Explains the shared files and sign-ins across Bots on one account, connector-token boundaries, treating outside content as data, and cleanup steps before sharing a Bot or ending a project.",
+        "verification_note_zh": "2026-11-29读取作者专栏英文全文，并逐项核对官方Approvals/security、Use the computer and apps、Grok Bot security文档。只采纳官方文档支持的共享电脑、OAuth令牌存放、外部内容提示注入防护边界、分享与删除/清理原则；文章中的六步清理清单据此核对。未独立读取文中引用的X帖子，也未执行提示词、连接器或清理操作。",
+        "verification_note_en": "Read the full English issue on 2026-11-29 and checked the official Approvals/security, Use the computer and apps, and Grok Bot security docs. The summary uses only claims supported by those docs: shared-computer scope, OAuth-token handling, limits of defenses against prompt injection, and sharing/deletion cleanup boundaries. The cited X posts were not independently reviewed; no prompts, connectors or cleanup actions were run.",
+        "status": "alive",
+        "evidence": "editorial",
+        "added": "2026-11-29",
+        "checked_at": "2026-11-29",
+        "collection_batch": "2026-11-29-daily-0900-approved",
+        "tags": [
+          "privacy",
+          "shared-computer",
+          "prompt-injection",
+          "cleanup"
+        ],
+        "platform": "blog"
+      },
+      "evidence_refs": [
+        {
+          "url": "https://studygrokbot.com/issues/2026-11-29/",
+          "scope": "读取英文原文全文；其中引用的X社区帖未独立核验。"
+        },
+        {
+          "url": "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
+          "scope": "核对外部来源不作为用户指令、审批边界与Auto Review原则。"
+        },
+        {
+          "url": "https://docs.x.ai/grok-bot/computer-and-apps",
+          "scope": "核对各Bot共享同一云电脑、文件/登录态与连接器使用说明。"
+        },
+        {
+          "url": "https://docs.x.ai/grok-bot/security",
+          "scope": "核对安全架构、OAuth token由服务端保存及外部内容防护表述。"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "status": "approved",
+    "approved_ids": [
+      "study-grokbot-issue-28-event-triggers",
+      "study-grokbot-issue-29-privacy-cleanup"
+    ],
+    "import_authorized": true,
+    "publish_authorized": true,
+    "approved_at": "2026-11-29"
+  }
+}

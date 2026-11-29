@@ -1,4 +1,67 @@
 # 外部收录：仅存原创摘要、链接、署名与核验记录，不存原文。
+- id: study-grokbot-issue-28-event-triggers
+  url: https://studygrokbot.com/issues/2026-11-28
+  title: Slack 事件触发与 Webhook：Grok Bot Routine 的测试和运行限额
+  title_en: "Event triggers in GrokBot: Slack triggers, webhooks, and run limits"
+  author: Licoy / Study GrokBot
+  author_url: https://github.com/Licoy
+  source: blog
+  lang: en
+  published: 2026-11-28
+  categories:
+    - recipes
+    - advanced
+    - templates
+  apps:
+    - Grok Bot
+    - Slack
+    - Webhook
+  summary_zh: 介绍用窄化的 Slack 条件或 Webhook 事件启动 Routine，解释 Webhook 返回 200 仅代表任务已开始，并整理测试副作用、运行记录及限额。
+  summary_en: Shows how narrow Slack conditions or webhooks can trigger routines, explains that HTTP 200 only means a run started, and covers test side effects, run history and limits.
+  verification_note_zh: 2026-11-29读取英文原文全文并核对官方 Skills and routines 文档（2026-11-19更新）中的Slack触发、Webhook字段与200回执、Test副作用、Routine数量/间隔/小时限额。作者给出的电商、手机快捷方式等场景为示例，未实测；中文页面为同篇译文，合并处理；未单独核验该文引用的X社区帖。
+  verification_note_en: Read the full English issue on 2026-11-29 and checked the official Skills and routines documentation (updated 2026-11-19) for Slack triggers, webhook fields and 200 responses, test side effects, and routine/run limits. The shop and shortcut scenarios are examples, not tested results. The Chinese page is a translation of the same work and is merged; cited X community posts were not independently checked.
+  status: alive
+  evidence: editorial
+  added: 2026-11-29
+  checked_at: 2026-11-29
+  collection_batch: 2026-11-29-daily-0900-approved
+  tags:
+    - slack-trigger
+    - webhook
+    - routine
+    - rate-limits
+  platform: web
+- id: study-grokbot-issue-29-privacy-cleanup
+  url: https://studygrokbot.com/issues/2026-11-29
+  title: Grok Bot 共享云电脑的隐私边界与项目收尾清单
+  title_en: "Privacy and data in GrokBot: the shared computer, outside content, and cleaning up"
+  author: Licoy / Study GrokBot
+  author_url: https://github.com/Licoy
+  source: blog
+  lang: en
+  published: 2026-11-29
+  categories:
+    - advanced
+    - templates
+  apps:
+    - Grok Bot
+    - Gmail
+    - Slack
+  summary_zh: 梳理同一账号下各 Bot 共享的云电脑文件与登录态、连接器令牌边界、外部内容应视为数据，以及分享 Bot 和项目结束时的清理清单。
+  summary_en: Explains the shared files and sign-ins across Bots on one account, connector-token boundaries, treating outside content as data, and cleanup steps before sharing a Bot or ending a project.
+  verification_note_zh: 2026-11-29读取作者专栏英文全文，并逐项核对官方Approvals/security、Use the computer and apps、Grok Bot security文档。只采纳官方文档支持的共享电脑、OAuth令牌存放、外部内容提示注入防护边界、分享与删除/清理原则；文章中的六步清理清单据此核对。未独立读取文中引用的X帖子，也未执行提示词、连接器或清理操作。
+  verification_note_en: "Read the full English issue on 2026-11-29 and checked the official Approvals/security, Use the computer and apps, and Grok Bot security docs. The summary uses only claims supported by those docs: shared-computer scope, OAuth-token handling, limits of defenses against prompt injection, and sharing/deletion cleanup boundaries. The cited X posts were not independently reviewed; no prompts, connectors or cleanup actions were run."
+  status: alive
+  evidence: editorial
+  added: 2026-11-29
+  checked_at: 2026-11-29
+  collection_batch: 2026-11-29-daily-0900-approved
+  tags:
+    - privacy
+    - shared-computer
+    - prompt-injection
+    - cleanup
+  platform: web
 - id: reddit-grokbot-claude-code-handoff
   url: https://reddit.com/r/GrokBot/comments/1y3gnda/grok_bot_claude_code_handoff
   title: 用 GitHub Issues 或 Slack/Drive 交接 Grok Bot 与 Claude Code 的工作
