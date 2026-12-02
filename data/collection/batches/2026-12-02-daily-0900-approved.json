@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-02-daily-0900-approved",
+  "collected_at": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "review_status_zh": "用户已批准：仅导入两条建议收录项并发布",
+  "recommended_ids": [
+    "study-grokbot-issue-30-x-radar",
+    "study-grokbot-issue-31-cloud-agent-coding"
+  ],
+  "counts": {
+    "evaluated": 2,
+    "recommended": 2,
+    "new": 2,
+    "updates": 0,
+    "duplicates": 0,
+    "hold": 0,
+    "excluded": 0
+  },
+  "counting_note_zh": "用户明确批准本批建议收录的2条并发布；1条待核验不在批准范围，未复制到此导入批次。",
+  "baseline": {
+    "head": "530f6bd83a10323dc38f46cada597e23e6b0c633",
+    "resource_count": 370,
+    "resources_sha256": "4383bf8d9fb06f0beeb784c585c40d46f27a5ac811e3363db8c01ab0b6812190"
+  },
+  "source_handoff": {
+    "provider": "Grok Bot 铁柱",
+    "expected_filename": "x-incremental-2026-12-02.json",
+    "status": "blocked-mac-locked",
+    "reason_zh": "只读查看时系统仍显示 Mac 锁定，无法进入铁柱会话或读取附件。此状态与此前报告相同；没有发送消息、重复扫描 X、调用付费 API 或查看其他聊天。",
+    "received_today": false,
+    "message_sent": false,
+    "x_rescan": false,
+    "paid_api_used": false
+  },
+  "deduplicated_before_collect": [
+    {
+      "url": "https://studygrokbot.com/issues/2026-11-30/",
+      "existing_id": null,
+      "reason": "同一篇文章在2026-12-01批次中因原站页尚未发布而标为hold；本轮作者站现已正式列出No.030，故作为原候选复核后重新送审，不是资源库中的重复项。"
+    },
+    {
+      "url": "https://studygrokbot.com/zh/issues/2026-12-01/",
+      "existing_id": "study-grokbot-issue-31-cloud-agent-coding",
+      "reason": "中文页是同一作者发布的英文Issue 31译文，合并至英文原作，不重复建档。"
+    }
+  ],
+  "discovery": [
+    "读取采集流程、sources.json、当前资源和近期报告；main HEAD与origin/main一致，受跟踪工作区干净。保留原有未跟踪候选；仅新增本轮批次文件。",
+    "复核上批Study GrokBot Issue 30：作者站现已正式发布稳定期号页，英文原文与中文译文均可访问；官方Troubleshooting与Skills and routines文档确认公开X读取边界及Routine安排/使用规则。摘要不采用该文中的X社区帖，未打开任何X帖子。",
+    "新核验Study GrokBot Issue 31：读取英文原文与中文镜像；以xAI官方How Grok Bot works、Files and results、Teams and enterprises及Cursor Cloud Agents文档交叉核对委派、结果附件、团队开关和PR边界。该编辑教程与既有单条X作者案例不同，侧重如何写工单、收集证据和由人审阅合并；文章里的X社区案例未单独核验。",
+    "公开检索GitHub、Reddit、YouTube、中文社区和官方来源。Reddit新用量讨论只看到一条个人报告，缺乏可复核的账户数据且没有代表性，不把个人消耗比例当作普遍结论，保留hold。YouTube结果超出最近72小时，不纳入本批。",
+    "尝试只读接收铁柱附件，但Mac仍锁定；未重新扫描X。没有执行页面提示词、外部操作或实测。"
+  ],
+  "candidates": [
+    {
+      "decision": "publish",
+      "reason": "原站已正式发布该期；教程把官方公开X搜索、需要连接插件的私有数据，以及定时Routine的频率和发布边界组织成可复用流程。上批待核验原因已解决。",
+      "relevance": "面向希望追踪行业主题或竞品的人，说明如何让 Grok Bot 只读搜索公开 X 内容并定时生成带链接简报，同时限制账号私有数据和对外发布。",
+      "verified_via": "page",
+      "resource": {
+        "id": "study-grokbot-issue-30-x-radar",
+        "url": "https://studygrokbot.com/issues/2026-11-30/",
+        "title": "把 Grok Bot 用作 X 资讯雷达：搜索帖子、追踪主题与定时简报",
+        "title_en": "GrokBot as your X radar: searching posts, tracking topics, and scheduled briefs",
+        "author": "Licoy / Study GrokBot",
+        "author_url": "https://github.com/Licoy",
+        "source": "blog",
+        "lang": "en",
+        "published": "2026-11-30",
+        "categories": [
+          "advanced",
+          "recipes",
+          "templates"
+        ],
+        "apps": [
+          "Grok Bot",
+          "X"
+        ],
+        "summary_zh": "讲解不连接 X 账号时只读搜索公开内容、连接插件后读取私信和书签等私有数据，并用 Routine 定时产出带原帖链接的简报；强调控制频率与发布审批。",
+        "summary_en": "Explains read-only public X search, the plugin needed for private data, and scheduled linked briefs with usage and publishing boundaries.",
+        "verification_note_zh": "2026-12-02读取英文原文与同篇中文译文全文。核对官方Troubleshooting中公开X搜索与私有数据连接器的区别、Skills and routines中的定时任务和使用说明；摘要仅采用这些已交叉核对内容。作者页现已正式发布No.030；未独立读取文章引用的X社区帖，也未执行提示词或实测。",
+        "verification_note_en": "Read the full English issue and its Chinese translation on 2026-12-02. Cross-checked the official Troubleshooting page for public X search versus private-data connectors and Skills and routines for scheduled runs and usage. The summary uses only those checked points. The author page now publishes No.030; cited X community posts were not independently opened, and no prompt or workflow was run.",
+        "status": "alive",
+        "evidence": "editorial",
+        "added": "2026-12-02",
+        "checked_at": "2026-12-02",
+        "collection_batch": "2026-12-02-daily-0900-approved",
+        "tags": [
+          "x-search",
+          "topic-monitoring",
+          "scheduled-briefs",
+          "read-only"
+        ],
+        "platform": "blog"
+      },
+      "evidence_refs": [
+        {
+          "url": "https://studygrokbot.com/issues/2026-11-30/",
+          "scope": "读取No.030英文原文全文，确认现已正式发布。"
+        },
+        {
+          "url": "https://studygrokbot.com/zh/issues/2026-11-30/",
+          "scope": "读取同一文章中文译文全文，仅用于核对翻译与合并，不视为独立作品。"
+        },
+        {
+          "url": "https://docs.grok.com/grok-bot/troubleshooting",
+          "scope": "核对无需连接X账号的公开搜索与需连接账号/插件的私有数据范围。"
+        },
+        {
+          "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations",
+          "scope": "核对Routine计划运行、测试和使用量说明。"
+        }
+      ]
+    },
+    {
+      "decision": "publish",
+      "reason": "该双语编辑教程将官方委派功能转成清楚的仓库工单、验收和证据清单，并解释如何查看任务成果及保留人工合并决定。与既有X作者的单次实践记录不同，侧重通用任务编写与审阅流程。",
+      "relevance": "帮助用户把 Grok Bot 的代码任务转交 Cursor Cloud Agent，明确仓库、需求、验收标准、禁改范围和证据，并在PR阶段自行审阅合并。",
+      "verified_via": "page",
+      "distinct_from": "x-ai-for-success-cloud-agents",
+      "resource": {
+        "id": "study-grokbot-issue-31-cloud-agent-coding",
+        "url": "https://studygrokbot.com/issues/2026-12-01/",
+        "title": "用 Grok Bot 把仓库编程任务交给 Cursor Cloud Agent",
+        "title_en": "Coding with GrokBot: handing repository work to a Cloud Agent",
+        "author": "Licoy / Study GrokBot",
+        "author_url": "https://github.com/Licoy",
+        "source": "blog",
+        "lang": "en",
+        "published": "2026-12-01",
+        "categories": [
+          "recipes",
+          "advanced",
+          "templates"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Cursor Cloud Agents",
+          "GitHub"
+        ],
+        "summary_zh": "把仓库改动拆成清晰工单交给 Cloud Agent：说明仓库与分支、需求、验收标准和禁改项，要求 PR、测试与截图，再在卡片和 PR 中审阅，由人决定是否合并。",
+        "summary_en": "Turns repository changes into clear Cloud Agent tickets: specify the repo, branch, task, acceptance criteria and limits; request a PR, tests and screenshots, then review before a human merges.",
+        "verification_note_zh": "2026-12-02读取英文原文与同篇中文译文全文。交叉核对xAI官方How Grok Bot works中的代码委派、Files and results中的结果附件与审阅证据、Teams and enterprises中的管理员Cloud Agents开关，以及Cursor官方Cloud Agents说明。文章是编辑指南，虚构案例和提示词未实测；未独立核验其引用的X社区帖。与资源x-ai-for-success-cloud-agents所记作者个人案例不同，本条聚焦通用任务简报和PR审阅。",
+        "verification_note_en": "Read the full English issue and its Chinese translation on 2026-12-02. Cross-checked xAI's How Grok Bot works for delegation, Files and results for returned artifacts and review evidence, Teams and enterprises for the admin Cloud Agents switch, and Cursor's official Cloud Agents guidance. The fictional case and prompts were not tested; cited X community posts were not independently opened. This general ticket-writing and PR-review guide differs from the personal example in x-ai-for-success-cloud-agents.",
+        "status": "alive",
+        "evidence": "editorial",
+        "added": "2026-12-02",
+        "checked_at": "2026-12-02",
+        "collection_batch": "2026-12-02-daily-0900-approved",
+        "tags": [
+          "cloud-agent",
+          "github",
+          "pull-request",
+          "task-brief",
+          "human-review"
+        ],
+        "platform": "blog"
+      },
+      "evidence_refs": [
+        {
+          "url": "https://studygrokbot.com/issues/2026-12-01/",
+          "scope": "读取No.031英文原文全文。"
+        },
+        {
+          "url": "https://studygrokbot.com/zh/issues/2026-12-01/",
+          "scope": "读取同一文章中文译文全文，作为去重核对，不单独收录。"
+        },
+        {
+          "url": "https://docs.grok.com/grok-bot/how-grok-bot-works",
+          "scope": "核对Grok Bot可将代码工作委派给Cursor Cloud Agent并附回结果。"
+        },
+        {
+          "url": "https://docs.grok.com/grok-bot/files-and-results",
+          "scope": "核对Cloud Agent结果附件、PR入口和可独立审阅的证据。"
+        },
+        {
+          "url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
+          "scope": "核对团队管理员可控制Bot是否委派Cloud Agent任务。"
+        },
+        {
+          "url": "https://docs.grok.com/build/agents-window/help/ai-features/background-agents",
+          "scope": "核对Cloud Agent隔离云环境、运行测试并生成PR证据的一般说明。"
+        }
+      ]
+    }
+  ],
+  "approval": {
+    "status": "approved",
+    "approved_ids": [
+      "study-grokbot-issue-30-x-radar",
+      "study-grokbot-issue-31-cloud-agent-coding"
+    ],
+    "import_authorized": true,
+    "publish_authorized": true,
+    "approved_at": "2026-12-02",
+    "scope_zh": "仅本聊天明确批准的 study-grokbot-issue-30-x-radar 与 study-grokbot-issue-31-cloud-agent-coding。"
+  }
+}

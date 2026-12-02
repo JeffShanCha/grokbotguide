@@ -1,4 +1,68 @@
 # 外部收录：仅存原创摘要、链接、署名与核验记录，不存原文。
+- id: study-grokbot-issue-30-x-radar
+  url: https://studygrokbot.com/issues/2026-11-30
+  title: 把 Grok Bot 用作 X 资讯雷达：搜索帖子、追踪主题与定时简报
+  title_en: "GrokBot as your X radar: searching posts, tracking topics, and scheduled briefs"
+  author: Licoy / Study GrokBot
+  author_url: https://github.com/Licoy
+  source: blog
+  lang: en
+  published: 2026-11-30
+  categories:
+    - advanced
+    - recipes
+    - templates
+  apps:
+    - Grok Bot
+    - X
+  summary_zh: 讲解不连接 X 账号时只读搜索公开内容、连接插件后读取私信和书签等私有数据，并用 Routine 定时产出带原帖链接的简报；强调控制频率与发布审批。
+  summary_en: Explains read-only public X search, the plugin needed for private data, and scheduled linked briefs with usage and publishing boundaries.
+  verification_note_zh: 2026-12-02读取英文原文与同篇中文译文全文。核对官方Troubleshooting中公开X搜索与私有数据连接器的区别、Skills and routines中的定时任务和使用说明；摘要仅采用这些已交叉核对内容。作者页现已正式发布No.030；未独立读取文章引用的X社区帖，也未执行提示词或实测。
+  verification_note_en: Read the full English issue and its Chinese translation on 2026-12-02. Cross-checked the official Troubleshooting page for public X search versus private-data connectors and Skills and routines for scheduled runs and usage. The summary uses only those checked points. The author page now publishes No.030; cited X community posts were not independently opened, and no prompt or workflow was run.
+  status: alive
+  evidence: editorial
+  added: 2026-12-02
+  checked_at: 2026-12-02
+  collection_batch: 2026-12-02-daily-0900-approved
+  tags:
+    - x-search
+    - topic-monitoring
+    - scheduled-briefs
+    - read-only
+  platform: web
+- id: study-grokbot-issue-31-cloud-agent-coding
+  url: https://studygrokbot.com/issues/2026-12-01
+  title: 用 Grok Bot 把仓库编程任务交给 Cursor Cloud Agent
+  title_en: "Coding with GrokBot: handing repository work to a Cloud Agent"
+  author: Licoy / Study GrokBot
+  author_url: https://github.com/Licoy
+  source: blog
+  lang: en
+  published: 2026-12-01
+  categories:
+    - recipes
+    - advanced
+    - templates
+  apps:
+    - Grok Bot
+    - Cursor Cloud Agents
+    - GitHub
+  summary_zh: 把仓库改动拆成清晰工单交给 Cloud Agent：说明仓库与分支、需求、验收标准和禁改项，要求 PR、测试与截图，再在卡片和 PR 中审阅，由人决定是否合并。
+  summary_en: "Turns repository changes into clear Cloud Agent tickets: specify the repo, branch, task, acceptance criteria and limits; request a PR, tests and screenshots, then review before a human merges."
+  verification_note_zh: 2026-12-02读取英文原文与同篇中文译文全文。交叉核对xAI官方How Grok Bot works中的代码委派、Files and results中的结果附件与审阅证据、Teams and enterprises中的管理员Cloud Agents开关，以及Cursor官方Cloud Agents说明。文章是编辑指南，虚构案例和提示词未实测；未独立核验其引用的X社区帖。与资源x-ai-for-success-cloud-agents所记作者个人案例不同，本条聚焦通用任务简报和PR审阅。
+  verification_note_en: Read the full English issue and its Chinese translation on 2026-12-02. Cross-checked xAI's How Grok Bot works for delegation, Files and results for returned artifacts and review evidence, Teams and enterprises for the admin Cloud Agents switch, and Cursor's official Cloud Agents guidance. The fictional case and prompts were not tested; cited X community posts were not independently opened. This general ticket-writing and PR-review guide differs from the personal example in x-ai-for-success-cloud-agents.
+  status: alive
+  evidence: editorial
+  added: 2026-12-02
+  checked_at: 2026-12-02
+  collection_batch: 2026-12-02-daily-0900-approved
+  tags:
+    - cloud-agent
+    - github
+    - pull-request
+    - task-brief
+    - human-review
+  platform: web
 - id: study-grokbot-issue-28-event-triggers
   url: https://studygrokbot.com/issues/2026-11-28
   title: Slack 事件触发与 Webhook：Grok Bot Routine 的测试和运行限额
