@@ -4,6 +4,7 @@
   title: Grok Bot 额度耗尽后的 Routine 记录与延迟消息顺序
   title_en: Grok Bot routine run history after usage exhaustion and delayed messages
   author: Globe_Teck；Cursor员工 Colin 回复
+  author_en: Globe_Teck; Cursor staff reply by Colin
   author_url: https://forum.cursor.com/t/grok-bot-after-weekly-usage-hits-100-and-resets-failed-routine-runs-vanish-and-held-agent-messages-arrive-late-in-bulk-known-workarounds/179464
   source: forum
   lang: en
