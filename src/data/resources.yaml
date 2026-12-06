@@ -1,4 +1,36 @@
 # 外部收录：仅存原创摘要、链接、署名与核验记录，不存原文。
+- id: forum-cursor-grokbot-routine-run-history-after-usage-reset
+  url: https://forum.cursor.com/t/grok-bot-after-weekly-usage-hits-100-and-resets-failed-routine-runs-vanish-and-held-agent-messages-arrive-late-in-bulk-known-workarounds/179464
+  title: Grok Bot 额度耗尽后的 Routine 记录与延迟消息顺序
+  title_en: Grok Bot routine run history after usage exhaustion and delayed messages
+  author: Globe_Teck；Cursor员工 Colin 回复
+  author_url: https://forum.cursor.com/t/grok-bot-after-weekly-usage-hits-100-and-resets-failed-routine-runs-vanish-and-held-agent-messages-arrive-late-in-bulk-known-workarounds/179464
+  source: forum
+  lang: en
+  published: 2026-11-28
+  categories:
+    - advanced
+    - recipes
+    - resources
+  apps:
+    - Grok Bot
+    - Cursor Community Forum
+  summary_zh: Cursor员工在支持论坛说明：可在Bot聊天中按名称查询Routine运行记录；额度耗尽的运行记为失败且不会自动补跑。延迟消息按旧到新读取，但不含发送时间。
+  summary_en: A Cursor staff reply says you can ask a Bot chat for a named routine's run history; runs rejected for exhausted usage are recorded as failed and not replayed. Held messages arrive oldest first without sent timestamps.
+  verification_note_zh: 2026-12-05读取论坛主题全文。原帖日期为2026-11-28；Cursor员工Colin于11月28日及12月3日回复，后一回复新增查询Routine历史运行的方法。仅记录该员工在论坛中对当前行为的说明；未登录账号查询、测试额度重置或操作消息队列。发帖者报告的账户用量与故障经历不作普遍结论。
+  verification_note_en: Read the full forum thread on 2026-12-05. The original post is dated 2026-11-28; Cursor staff member Colin replied on Nov 28 and Dec 3, with the later reply adding a way to query routine run history. This records staff statements about current behavior only; no account query, quota-reset test, or message-queue action was performed. The poster's usage figures and incidents are not generalized.
+  status: alive
+  evidence: author-reported
+  added: 2026-12-05
+  checked_at: 2026-12-05
+  collection_batch: 2026-12-05-daily-0900-review
+  tags:
+    - routine
+    - run-history
+    - usage-limits
+    - delayed-messages
+    - troubleshooting
+  platform: web
 - id: study-grokbot-issue-30-x-radar
   url: https://studygrokbot.com/issues/2026-11-30
   title: 把 Grok Bot 用作 X 资讯雷达：搜索帖子、追踪主题与定时简报
