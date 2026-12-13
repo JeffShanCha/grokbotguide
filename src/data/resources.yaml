@@ -1,4 +1,271 @@
 # 外部收录：仅存原创摘要、链接、署名与核验记录，不存原文。
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-akshay-aidev-gmail-promo-cleanup-prompt
+  url: https://x.com/akshay_aidev/status/2131911491070972052
+  title: "Gmail cleanup prompt: list top promo senders, then unsubscribe and archive only what you approve"
+  author: akshay_aidev
+  author_url: https://x.com/akshay_aidev
+  lang: en
+  published: 2026-12-13
+  categories:
+    - advanced
+    - templates
+  tags:
+    - gmail
+    - inbox-cleanup
+    - unsubscribe
+    - prompt
+    - approvals
+  apps:
+    - Gmail
+    - Grok Bot
+  summary_zh: 先统计推广邮件发件人及数量，排除收据、银行和提醒；等待用户选择后，只对确认项退订并归档，不删除邮件。
+  summary_en: List promotional senders and counts, exclude receipts, banks and alerts, then wait for approval before unsubscribing and archiving selected mail; never delete.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，给出一条可直接粘贴的 Gmail 清理提示词，先列出推广发件人、等用户挑选后再退订和归档，且从不删除，属于具体可执行的提示词。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-carolinadill-airpods-mute-voice-call
+  url: https://x.com/CarolinaDill/status/2130789287159316815
+  title: Mute a Grok Bot voice call with your AirPods stem
+  author: CarolinaDill
+  author_url: https://x.com/CarolinaDill
+  lang: en
+  published: 2026-12-09
+  categories:
+    - start
+  tags:
+    - iphone
+    - voice-call
+    - airpods
+    - mute
+    - tips
+  apps:
+    - Grok Bot
+    - AirPods
+  summary_zh: 作者称在 iPhone Grok Bot 通话中按 AirPods 耳机柄可静音，再按一次取消静音；转述已并入原帖。
+  summary_en: The author says pressing the AirPods stem during an iPhone Grok Bot call mutes the microphone and pressing again unmutes it; a repost is merged.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。原帖全文已读，给出在 Grok Bot iPhone 应用语音通话中按 AirPods 柄静音和取消静音的具体操作，属于小技巧；转述它的 gregbailey 帖并入本条。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-dadbodwithbots-packing-travel-stylist-prompt
+  url: https://x.com/DadBodwithBots/status/2131765168711303356
+  title: "Packing prompt: travel bot and stylist bot plan outfits for one carry-on"
+  author: DadBodwithBots
+  author_url: https://x.com/DadBodwithBots
+  lang: en
+  published: 2026-12-12
+  categories:
+    - recipes
+    - templates
+  tags:
+    - travel
+    - packing
+    - multi-bot
+    - prompt
+  apps:
+    - Grok Bot
+  summary_zh: 旅行 Bot 查看目的地天气，造型 Bot 根据衣橱清单搭配，并控制在一件随身行李内、列出缺少物品。
+  summary_en: A travel bot checks destination weather while a stylist bot selects outfits from a wardrobe list, stays within one carry-on, and lists missing items.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，描述旅行 Bot 与造型 Bot 协作准备行李的真实用法，并给出可直接使用的提示词。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-dashinggdaniel-text-grok-bot-google-messages-rcs
+  url: https://x.com/dashinggdaniel/status/2131535676843950193
+  title: "Text Grok Bot from Google Messages (RCS): 30-second setup"
+  author: dashinggdaniel
+  author_url: https://x.com/dashinggdaniel
+  lang: en
+  published: 2026-12-11
+  categories:
+    - start
+  tags:
+    - rcs
+    - sms
+    - google-messages
+    - phone-linking
+    - setup
+  apps:
+    - Grok Bot
+    - Google Messages
+  summary_zh: 启用 RCS、从 Grok Bot Texting 发起手机关联并输入验证码；部分三星设备可能需要将 Google Messages 设为默认短信应用。
+  summary_en: Enable RCS, start phone linking from Grok Bot Texting, and enter the verification code; some Samsung devices may need Google Messages as the default SMS app.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。原帖全文已读，给出在 Google Messages 中通过 RCS 给 Grok Bot 发短信的三步绑定方法和三星手机的处理办法；中文精选帖对其的转述并入本条。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-horseglock-one-page-job-card
+  url: https://x.com/Horseglock/status/2131855539290173592
+  title: "A one-page job card for every Grok Bot: job, read access, never-do, approver"
+  author: Horseglock
+  author_url: https://x.com/Horseglock
+  lang: en
+  published: 2026-12-12
+  categories:
+    - bots
+    - templates
+  tags:
+    - job-card
+    - permissions
+    - approvals
+    - bot-design
+  apps:
+    - Grok Bot
+  summary_zh: 每个 Bot 配一页岗位卡，写明职责、可读取内容、绝不能执行的事项和审批人；禁区未定义意味着尚未准备就绪。
+  summary_en: A one-page bot job card covers role, readable data, prohibited actions and approver; undefined prohibitions mean the bot is not ready.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，提出给每个 Bot 写一页岗位卡的具体四项内容，并给出判断 Bot 是否准备好的标准，属于可直接采用的配置方法。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-perlierely-carousel-content-workflow
+  url: https://x.com/perlierely/status/2131673078363033720
+  title: "Content workflow with Grok Bot: Airtable schedule, carousel bot and copywriter bot"
+  author: perlierely
+  author_url: https://x.com/perlierely
+  lang: en
+  published: 2026-12-12
+  categories:
+    - recipes
+    - advanced
+  tags:
+    - content
+    - instagram
+    - airtable
+    - google-drive
+    - multi-bot
+    - feedback-loop
+  apps:
+    - Grok Bot
+    - Airtable
+    - Instagram
+    - Google Drive
+  summary_zh: Airtable 排期并参考 Instagram 数据，选题 Bot 提议轮播主题、文案 Bot 起草，再从 Drive 图片准备草稿；发布前由人审核，修改用于调整后续草稿。
+  summary_en: An Airtable schedule informed by Instagram data, an ideation bot, a copywriter bot and Drive images produce drafts; a person reviews before publishing.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，按步骤记录了内容 Bot 与文案 Bot 围绕 Airtable、Instagram 数据和 Google Drive 协作制作轮播图的真实流程。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-shahrzadafshar-beginners-ai-team-five-steps
+  url: https://x.com/ShahrzadPAfshar/status/2131833635401842847
+  title: "Grok Bot for Beginners: Build Your Own AI Team in 5 Simple Steps"
+  author: ShahrzadPAfshar
+  author_url: https://x.com/ShahrzadPAfshar
+  lang: en
+  published: 2026-12-12
+  categories:
+    - start
+    - advanced
+  tags:
+    - beginner
+    - multi-bot
+    - skills
+    - routines
+    - interview-prompt
+    - approvals
+  apps:
+    - Grok Bot
+  summary_zh: 从选择重复任务、划分岗位和审批，到通过访谈整理 Skill、理解 Skill 与 Routine，并要求 Bot 提供证据后再报告完成。
+  summary_en: A five-step beginner guide moves from choosing a recurring task and defining roles and approvals to eliciting a skill, distinguishing skills from routines, and requiring evidence before reporting completion.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，给出新手搭建 Bot 团队的 5 个步骤、让 AI 访谈自己并生成技能的提示词、例程示例和验收指令，属于入门教程。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-shubhamsharma-task-to-routine-four-steps
+  url: https://x.com/ShubhamSharma_8/status/2131839067432337766
+  title: From one task to a Bot that runs without you, in 4 steps
+  author: ShubhamSharma_8
+  author_url: https://x.com/ShubhamSharma_8
+  lang: en
+  published: 2026-12-12
+  categories:
+    - advanced
+    - templates
+  tags:
+    - skills
+    - routines
+    - event-trigger
+    - approvals
+    - usage
+  apps:
+    - Grok Bot
+  summary_zh: 先手动完成并纠正任务，再保存为 Skill、转成 Routine 并测试，最后考虑从定时改为窄范围事件触发；强调先草拟、审批和缺数据时停止。
+  summary_en: Complete and correct a task manually, save it as a skill, test it as a routine, then consider a narrow event trigger; emphasize draft-first approvals and stopping on missing data.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，按先手动跑通、存成技能、变成例程、再从定时改为事件触发的顺序给出四步方法和三条规则，属于可执行的自动化步骤。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
+- source: x
+  platform: x
+  status: alive
+  evidence: author-reported
+  added: 2026-12-13
+  checked_at: 2026-12-13
+  collection_batch: 2026-12-13-daily-0900-review
+  id: x-vleytman-server-monitoring-webhooks
+  url: https://x.com/vleytman/status/2131908917080834319
+  title: How I monitor 15 servers on autopilot with Grok Bot
+  author: vleytman
+  author_url: https://x.com/vleytman
+  lang: en
+  published: 2026-12-13
+  categories:
+    - advanced
+    - recipes
+  tags:
+    - server-monitoring
+    - webhook
+    - event-trigger
+    - security-bulletins
+    - least-privilege
+    - sysadmin
+  apps:
+    - Grok Bot
+    - HetrixTools
+  summary_zh: 作者描述将 HetrixTools 告警通过 Webhook 交给受限权限的运维 Bot，Bot 只诊断并草拟修复建议或工单，不直接修改生产环境；另一 Bot 每日比对安全公告与已记录版本。
+  summary_en: The author routes HetrixTools alerts to a scoped operations bot that diagnoses and drafts fixes or tickets without changing production; a second bot checks bulletins against recorded versions.
+  verification_note_zh: 依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，是真实运维案例：用 HetrixTools webhook 唤醒系统管理员 Bot、限定服务器权限、只诊断不自动修复，并由第二个 Bot 每日比对安全公告，给出可照做的搭建步骤。
+  verification_note_en: Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review.
 - id: forum-cursor-grokbot-routine-run-history-after-usage-reset
   url: https://forum.cursor.com/t/grok-bot-after-weekly-usage-hits-100-and-resets-failed-routine-runs-vanish-and-held-agent-messages-arrive-late-in-bulk-known-workarounds/179464
   title: Grok Bot 额度耗尽后的 Routine 记录与延迟消息顺序

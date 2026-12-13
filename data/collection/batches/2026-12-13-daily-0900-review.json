@@ -1,0 +1,792 @@
+{
+  "id": "2026-12-13-daily-0900-review",
+  "collected_at": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "review_status_zh": "待审核，未导入、未发布。decision=publish 仅表示编辑建议。",
+  "source_handoff": {
+    "provider": "Grok Bot 铁柱",
+    "expected_filename": "x-incremental-2026-12-13.json",
+    "saved_copy": "/Users/niuzhuang/Downloads/x-incremental-2026-12-13.json",
+    "status": "received",
+    "received_today": true,
+    "message_sent": false,
+    "x_rescan": false,
+    "paid_api_used": false,
+    "source_counts": {
+      "evaluated": 30,
+      "recommended": 14,
+      "hold": 5,
+      "rejected": 11
+    }
+  },
+  "discovery": [
+    "北京时间2026-12-13 09:00执行；只读接收铁柱当日附件，附件记载评估30项（建议14、待核验5、排除11），覆盖窗口从12月10日起。未发消息触发采集、未重扫X、未使用付费API。",
+    "跨平台搜索覆盖官方、GitHub、Reddit、YouTube、Bilibili、Linux.do及公开中文社区。Reddit搜索发现1.11.1官方更新转帖，与12月12日待审官方更新候选重复；GitHub发现一份依据12月4日X指南整理的 weekly-skill-learning-loop，超出72小时且为二手资料。其余结果超窗、重复或不足以核验，不加入候选池。",
+    "对照 resources.yaml 与12月11、12日待审批次。3条转载/汇编单独去重：Michael_Fenech 同作者转述并入其12月7日原作（超窗）；Greg Bailey 转述并入 CarolinaDill 原帖；lula50185915 汇编中的 RCS 操作并入 dashinggdaniel 原帖。Reddit官方更新转帖不重复建立条目。",
+    "从其余建议项中推荐9条；商业推广且细节不足、与已有多 Bot 架构重叠、金融自动化风险较高的内容排除。5条仍缺长文、视频或外链核验。所有核验描述依据铁柱附件；Codex未逐帖重开X或做实测。",
+    "覆盖限制：各平台搜索非穷尽；附件分页和时间窗口不是全量；视频未观看、第三方模板未安装或审计。"
+  ],
+  "counts": {
+    "evaluated": 30,
+    "recommended": 9,
+    "new": 9,
+    "updates": 0,
+    "duplicates": 3,
+    "hold": 5,
+    "excluded": 13
+  },
+  "recommended_ids": [
+    "x-akshay-aidev-gmail-promo-cleanup-prompt",
+    "x-vleytman-server-monitoring-webhooks",
+    "x-shahrzadafshar-beginners-ai-team-five-steps",
+    "x-shubhamsharma-task-to-routine-four-steps",
+    "x-carolinadill-airpods-mute-voice-call",
+    "x-dashinggdaniel-text-grok-bot-google-messages-rcs",
+    "x-dadbodwithbots-packing-travel-stylist-prompt",
+    "x-perlierely-carousel-content-workflow",
+    "x-horseglock-one-page-job-card"
+  ],
+  "deduplicated_before_collect": [
+    {
+      "url": "https://x.com/Michael_Fenech_/status/2131898141196861871",
+      "title": "Here's how I'd use Grok Bot to take 7 time-consuming jobs off the hands of busy parents",
+      "reason": "同作者转述其12月7日原始长文；合并原作，且原作超出本轮窗口。"
+    },
+    {
+      "url": "https://x.com/gregbailey/status/2131886907361579074",
+      "title": "Field Guide No. 2: mute a Grok Bot call without touching your phone",
+      "reason": "转述 CarolinaDill 的 AirPods 静音技巧，合并至原帖。"
+    },
+    {
+      "url": "https://x.com/lula50185915/status/2131652762593280171",
+      "title": "Grok Bot 玩法精选｜12.12",
+      "reason": "汇编重复转述 dashinggdaniel 的 RCS 设置并混合未经逐项核验的仓库目录，不另建条目。"
+    }
+  ],
+  "candidates": [
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。帖文全文已读，给出一条可直接粘贴的 Gmail 清理提示词，先列出推广发件人、等用户挑选后再退订和归档，且从不删除，属于具体可执行的提示词。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "Gmail 推广邮件清理提示词：先列发件人，再按确认退订归档",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-akshay-aidev-gmail-promo-cleanup-prompt",
+        "url": "https://x.com/akshay_aidev/status/2131911491070972052",
+        "title": "Gmail cleanup prompt: list top promo senders, then unsubscribe and archive only what you approve",
+        "author": "akshay_aidev",
+        "author_url": "https://x.com/akshay_aidev",
+        "lang": "en",
+        "published": "2026-12-13",
+        "categories": [
+          "advanced",
+          "templates"
+        ],
+        "tags": [
+          "gmail",
+          "inbox-cleanup",
+          "unsubscribe",
+          "prompt",
+          "approvals"
+        ],
+        "apps": [
+          "Gmail",
+          "Grok Bot"
+        ],
+        "summary_zh": "先统计推广邮件发件人及数量，排除收据、银行和提醒；等待用户选择后，只对确认项退订并归档，不删除邮件。",
+        "summary_en": "List promotional senders and counts, exclude receipts, banks and alerts, then wait for approval before unsubscribing and archiving selected mail; never delete.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，给出一条可直接粘贴的 Gmail 清理提示词，先列出推广发件人、等用户挑选后再退订和归档，且从不删除，属于具体可执行的提示词。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。X 长文全文已读，是真实运维案例：用 HetrixTools webhook 唤醒系统管理员 Bot、限定服务器权限、只诊断不自动修复，并由第二个 Bot 每日比对安全公告，给出可照做的搭建步骤。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "HetrixTools Webhook 触发的服务器巡检 Bot",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-vleytman-server-monitoring-webhooks",
+        "url": "https://x.com/vleytman/status/2131908917080834319",
+        "title": "How I monitor 15 servers on autopilot with Grok Bot",
+        "author": "vleytman",
+        "author_url": "https://x.com/vleytman",
+        "lang": "en",
+        "published": "2026-12-13",
+        "categories": [
+          "advanced",
+          "recipes"
+        ],
+        "tags": [
+          "server-monitoring",
+          "webhook",
+          "event-trigger",
+          "security-bulletins",
+          "least-privilege",
+          "sysadmin"
+        ],
+        "apps": [
+          "Grok Bot",
+          "HetrixTools"
+        ],
+        "summary_zh": "作者描述将 HetrixTools 告警通过 Webhook 交给受限权限的运维 Bot，Bot 只诊断并草拟修复建议或工单，不直接修改生产环境；另一 Bot 每日比对安全公告与已记录版本。",
+        "summary_en": "The author routes HetrixTools alerts to a scoped operations bot that diagnoses and drafts fixes or tickets without changing production; a second bot checks bulletins against recorded versions.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，是真实运维案例：用 HetrixTools webhook 唤醒系统管理员 Bot、限定服务器权限、只诊断不自动修复，并由第二个 Bot 每日比对安全公告，给出可照做的搭建步骤。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。X 长文全文已读，给出新手搭建 Bot 团队的 5 个步骤、让 AI 访谈自己并生成技能的提示词、例程示例和验收指令，属于入门教程。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "Grok Bot 新手五步：拆分任务、访谈建 Skill 与验收",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-shahrzadafshar-beginners-ai-team-five-steps",
+        "url": "https://x.com/ShahrzadPAfshar/status/2131833635401842847",
+        "title": "Grok Bot for Beginners: Build Your Own AI Team in 5 Simple Steps",
+        "author": "ShahrzadPAfshar",
+        "author_url": "https://x.com/ShahrzadPAfshar",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "start",
+          "advanced"
+        ],
+        "tags": [
+          "beginner",
+          "multi-bot",
+          "skills",
+          "routines",
+          "interview-prompt",
+          "approvals"
+        ],
+        "apps": [
+          "Grok Bot"
+        ],
+        "summary_zh": "从选择重复任务、划分岗位和审批，到通过访谈整理 Skill、理解 Skill 与 Routine，并要求 Bot 提供证据后再报告完成。",
+        "summary_en": "A five-step beginner guide moves from choosing a recurring task and defining roles and approvals to eliciting a skill, distinguishing skills from routines, and requiring evidence before reporting completion.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，给出新手搭建 Bot 团队的 5 个步骤、让 AI 访谈自己并生成技能的提示词、例程示例和验收指令，属于入门教程。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "商业推广账号发布的增长案例，流量数据为作者自报，缺少足够具体、可独立核对的操作步骤。",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-seobetterhq-multilingual-guides-case",
+        "url": "https://x.com/seobetterhq/status/2131705871243817049",
+        "title": "How I Put 3 Guides Live in 13 Languages in 23 Days Using Grok Bot",
+        "author": "seobetterhq",
+        "author_url": "https://x.com/seobetterhq",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "recipes"
+        ],
+        "tags": [
+          "seo",
+          "translation",
+          "content-qa",
+          "approvals",
+          "case-study",
+          "ai-search"
+        ],
+        "apps": [
+          "Grok Bot",
+          "X",
+          "Google Search Console"
+        ],
+        "summary_zh": "SEOBetter 创始人记录 23 天内上线 3 篇指南、共 13 种语言 39 个页面的过程：交接时告诉 Bot 身份、目标和写作规则（署名、只用短横线、不用时效性开头、全文翻译）；Bot 先做只读审计，再按来源、FAQ、内链、自有图片、可读性质检草稿，不合格就退回修改；每种语言页面逐个打开检查互链；X 帖子逐条人工批准。作者公开了引用评分和 4 次展示、0 次点击的真实数据，并给出 12 条做法。",
+        "summary_en": "A founder's log of publishing 3 guides in 13 languages: handover rules, read-only audit, QA checklist before publishing, full translations checked page by page, and per-post approval, with candid traffic numbers.",
+        "verification_note_zh": "已读 X 长文正文。配图未查看。作者是 SEOBetter 创始人，文末推广自家免费 AI Citation Score 工具，存在利益相关。展示、点击和评分数据为作者自述，未核实。未复现。",
+        "verification_note_en": "Article text read; images not viewed. The author founded SEOBetter and promotes its free AI Citation Score tool. Metrics are author-reported. Not reproduced."
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "与资料库已有多角色小企业 Bot 架构高度相近，新增可核验步骤有限。",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-unseenshift-small-business-bot-staff-7-days",
+        "url": "https://x.com/UnseenShift/status/2130912710585958743",
+        "title": "You don't need staff to run a company anymore. You need one rule: the bot drafts, you approve.",
+        "author": "UnseenShift",
+        "author_url": "https://x.com/UnseenShift",
+        "lang": "en",
+        "published": "2026-12-10",
+        "categories": [
+          "start",
+          "bots",
+          "recipes"
+        ],
+        "tags": [
+          "small-business",
+          "multi-bot",
+          "approvals",
+          "routines",
+          "security",
+          "scam-warning"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Gmail",
+          "Google Drive",
+          "Notion",
+          "Slack"
+        ],
+        "summary_zh": "面向普通人的 7 天方案：先选已有客户的小生意，让一个 Bot 写一页计划；按研究、内容、回复、行政四个岗位分工，每个 Bot 首条消息写清负责什么、交给谁、哪些事不能擅自做；把例行工作排成一天的时间表；钱、最终批准、客户关系和判断留给自己。作者介绍自己账号的内容、回复和日常例程，并说明成本、错误、共享电脑、密码和仿冒 AI 诈骗的风险。",
+        "summary_en": "A 7-day plan for a small business with bot staff: one-page plan, four roles with handoff and never-do lines, a daily routine schedule, humans keeping money and approvals, plus cost, privacy and scam notes.",
+        "verification_note_zh": "已读 X 长文正文及文末 14 条来源列表。文中引用的官方文档和他人收入帖未逐一打开核对。账号带加密货币相关回复场景，但本文不是营销。价格说明以 2026-12-08 更新的订阅页为据，属时效信息。未复现。",
+        "verification_note_en": "Article text and source list read; cited docs and revenue posts not individually checked. Pricing reflects a 2026-12-08 page. Not reproduced."
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "涉及 TradingView 回测和交易信号，但设置细节和绩效依据不足；金融自动化误导风险较高。",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-goon-crypto-tradingview-analyst-setup",
+        "url": "https://x.com/goon_crypto/status/2130992088674410620",
+        "title": "How to Turn Grok Bot Into Your Personal TradingView Analyst (Full Setup)",
+        "author": "goon_crypto",
+        "author_url": "https://x.com/goon_crypto",
+        "lang": "en",
+        "published": "2026-12-10",
+        "categories": [
+          "recipes",
+          "bots"
+        ],
+        "tags": [
+          "tradingview",
+          "charts",
+          "backtest",
+          "alerts",
+          "multi-bot",
+          "prompts",
+          "crypto"
+        ],
+        "apps": [
+          "Grok Bot",
+          "TradingView"
+        ],
+        "summary_zh": "7 步把 Grok Bot 接到 TradingView：建主管 Bot，让它创建 TradingView Analyst 并登录连接；检查自选列表各币种 4H 和日线的趋势、支撑阻力和指标；对单一策略在前 200 或 400 个币上回测并统计涨幅；每天 8 点发市场简报；设定多个信号同时出现才提醒，并附历史命中率；就单张图讨论多空理由；再建波浪、动量、新闻三个分析师 Bot，由主管汇总判断。",
+        "summary_en": "Seven prompts to connect Grok Bot to TradingView: link the account, scan a watchlist, backtest across coins, send a daily brief, alert on signal confluence, discuss a chart, and run wave, momentum and news analyst bots.",
+        "verification_note_zh": "已读 X 长文正文和 7 段提示词代码块。配图未查看。涉及加密货币交易分析，历史命中率不等于未来收益，内容不构成投资建议。TradingView 连接方式和用量消耗为作者自述，未核实。未复现。",
+        "verification_note_en": "Article text and 7 prompt code blocks read; images not viewed. Trading analysis content, not investment advice; historical hit rates are not future results. Not reproduced."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。X 长文全文已读，按先手动跑通、存成技能、变成例程、再从定时改为事件触发的顺序给出四步方法和三条规则，属于可执行的自动化步骤。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "从单次任务到 Routine：手动跑通、保存 Skill、再加触发器",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-shubhamsharma-task-to-routine-four-steps",
+        "url": "https://x.com/ShubhamSharma_8/status/2131839067432337766",
+        "title": "From one task to a Bot that runs without you, in 4 steps",
+        "author": "ShubhamSharma_8",
+        "author_url": "https://x.com/ShubhamSharma_8",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "advanced",
+          "templates"
+        ],
+        "tags": [
+          "skills",
+          "routines",
+          "event-trigger",
+          "approvals",
+          "usage"
+        ],
+        "apps": [
+          "Grok Bot"
+        ],
+        "summary_zh": "先手动完成并纠正任务，再保存为 Skill、转成 Routine 并测试，最后考虑从定时改为窄范围事件触发；强调先草拟、审批和缺数据时停止。",
+        "summary_en": "Complete and correct a task manually, save it as a skill, test it as a routine, then consider a narrow event trigger; emphasize draft-first approvals and stopping on missing data.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。X 长文全文已读，按先手动跑通、存成技能、变成例程、再从定时改为事件触发的顺序给出四步方法和三条规则，属于可执行的自动化步骤。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。原帖全文已读，给出在 Grok Bot iPhone 应用语音通话中按 AirPods 柄静音和取消静音的具体操作，属于小技巧；转述它的 gregbailey 帖并入本条。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "用 AirPods 耳机柄控制 Grok Bot 语音通话静音",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-carolinadill-airpods-mute-voice-call",
+        "url": "https://x.com/CarolinaDill/status/2130789287159316815",
+        "title": "Mute a Grok Bot voice call with your AirPods stem",
+        "author": "CarolinaDill",
+        "author_url": "https://x.com/CarolinaDill",
+        "lang": "en",
+        "published": "2026-12-09",
+        "categories": [
+          "start"
+        ],
+        "tags": [
+          "iphone",
+          "voice-call",
+          "airpods",
+          "mute",
+          "tips"
+        ],
+        "apps": [
+          "Grok Bot",
+          "AirPods"
+        ],
+        "summary_zh": "作者称在 iPhone Grok Bot 通话中按 AirPods 耳机柄可静音，再按一次取消静音；转述已并入原帖。",
+        "summary_en": "The author says pressing the AirPods stem during an iPhone Grok Bot call mutes the microphone and pressing again unmutes it; a repost is merged.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。原帖全文已读，给出在 Grok Bot iPhone 应用语音通话中按 AirPods 柄静音和取消静音的具体操作，属于小技巧；转述它的 gregbailey 帖并入本条。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。原帖全文已读，给出在 Google Messages 中通过 RCS 给 Grok Bot 发短信的三步绑定方法和三星手机的处理办法；中文精选帖对其的转述并入本条。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "Google Messages 通过 RCS 连接 Grok Bot 的设置步骤",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-dashinggdaniel-text-grok-bot-google-messages-rcs",
+        "url": "https://x.com/dashinggdaniel/status/2131535676843950193",
+        "title": "Text Grok Bot from Google Messages (RCS): 30-second setup",
+        "author": "dashinggdaniel",
+        "author_url": "https://x.com/dashinggdaniel",
+        "lang": "en",
+        "published": "2026-12-11",
+        "categories": [
+          "start"
+        ],
+        "tags": [
+          "rcs",
+          "sms",
+          "google-messages",
+          "phone-linking",
+          "setup"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Google Messages"
+        ],
+        "summary_zh": "启用 RCS、从 Grok Bot Texting 发起手机关联并输入验证码；部分三星设备可能需要将 Google Messages 设为默认短信应用。",
+        "summary_en": "Enable RCS, start phone linking from Grok Bot Texting, and enter the verification code; some Samsung devices may need Google Messages as the default SMS app.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。原帖全文已读，给出在 Google Messages 中通过 RCS 给 Grok Bot 发短信的三步绑定方法和三星手机的处理办法；中文精选帖对其的转述并入本条。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。帖文全文已读，描述旅行 Bot 与造型 Bot 协作准备行李的真实用法，并给出可直接使用的提示词。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "旅行 Bot 与造型 Bot 合作生成随身行李穿搭清单",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-dadbodwithbots-packing-travel-stylist-prompt",
+        "url": "https://x.com/DadBodwithBots/status/2131765168711303356",
+        "title": "Packing prompt: travel bot and stylist bot plan outfits for one carry-on",
+        "author": "DadBodwithBots",
+        "author_url": "https://x.com/DadBodwithBots",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "recipes",
+          "templates"
+        ],
+        "tags": [
+          "travel",
+          "packing",
+          "multi-bot",
+          "prompt"
+        ],
+        "apps": [
+          "Grok Bot"
+        ],
+        "summary_zh": "旅行 Bot 查看目的地天气，造型 Bot 根据衣橱清单搭配，并控制在一件随身行李内、列出缺少物品。",
+        "summary_en": "A travel bot checks destination weather while a stylist bot selects outfits from a wardrobe list, stays within one carry-on, and lists missing items.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，描述旅行 Bot 与造型 Bot 协作准备行李的真实用法，并给出可直接使用的提示词。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。帖文全文已读，按步骤记录了内容 Bot 与文案 Bot 围绕 Airtable、Instagram 数据和 Google Drive 协作制作轮播图的真实流程。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "Airtable、Instagram 与 Google Drive 的轮播内容草稿流程",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-perlierely-carousel-content-workflow",
+        "url": "https://x.com/perlierely/status/2131673078363033720",
+        "title": "Content workflow with Grok Bot: Airtable schedule, carousel bot and copywriter bot",
+        "author": "perlierely",
+        "author_url": "https://x.com/perlierely",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "recipes",
+          "advanced"
+        ],
+        "tags": [
+          "content",
+          "instagram",
+          "airtable",
+          "google-drive",
+          "multi-bot",
+          "feedback-loop"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Airtable",
+          "Instagram",
+          "Google Drive"
+        ],
+        "summary_zh": "Airtable 排期并参考 Instagram 数据，选题 Bot 提议轮播主题、文案 Bot 起草，再从 Drive 图片准备草稿；发布前由人审核，修改用于调整后续草稿。",
+        "summary_en": "An Airtable schedule informed by Instagram data, an ideation bot, a copywriter bot and Drive images produce drafts; a person reviews before publishing.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，按步骤记录了内容 Bot 与文案 Bot 围绕 Airtable、Instagram 数据和 Google Drive 协作制作轮播图的真实流程。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "publish",
+      "reason": "铁柱附件记载原帖已读；未独立复现或对照官方文档。帖文全文已读，提出给每个 Bot 写一页岗位卡的具体四项内容，并给出判断 Bot 是否准备好的标准，属于可直接采用的配置方法。",
+      "relevance": "原帖具体讨论 Grok Bot 技能、例程、应用组合或可复用岗位配置。",
+      "verified_via": "page",
+      "review_title_zh": "Grok Bot 一页岗位卡：职责、可读范围、禁区与审批人",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-horseglock-one-page-job-card",
+        "url": "https://x.com/Horseglock/status/2131855539290173592",
+        "title": "A one-page job card for every Grok Bot: job, read access, never-do, approver",
+        "author": "Horseglock",
+        "author_url": "https://x.com/Horseglock",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "bots",
+          "templates"
+        ],
+        "tags": [
+          "job-card",
+          "permissions",
+          "approvals",
+          "bot-design"
+        ],
+        "apps": [
+          "Grok Bot"
+        ],
+        "summary_zh": "每个 Bot 配一页岗位卡，写明职责、可读取内容、绝不能执行的事项和审批人；禁区未定义意味着尚未准备就绪。",
+        "summary_en": "A one-page bot job card covers role, readable data, prohibited actions and approver; undefined prohibitions mean the bot is not ready.",
+        "verification_note_zh": "依铁柱当日附件记载的原帖阅读结果整理；Codex 未逐帖重新打开或测试，用户批准前不导入。帖文全文已读，提出给每个 Bot 写一页岗位卡的具体四项内容，并给出判断 Bot 是否准备好的标准，属于可直接采用的配置方法。",
+        "verification_note_en": "Based on Tiezhu handoff notes; Codex did not independently reopen or test the post. Not imported pending review."
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "对五家企业的归纳属二手自述案例，与已收录的多 Bot 分工及审批架构重叠，缺少可独立核对的细节。",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-coleviasol-five-businesses-same-org-chart",
+        "url": "https://x.com/ColeViaSol/status/2131583675733029129",
+        "title": "I studied 5 Grok Bot businesses. They all built the same org chart.",
+        "author": "ColeViaSol",
+        "author_url": "https://x.com/ColeViaSol",
+        "lang": "en",
+        "published": "2026-12-12",
+        "categories": [
+          "advanced",
+          "bots"
+        ],
+        "tags": [
+          "multi-bot",
+          "chief-of-staff",
+          "org-chart",
+          "skills",
+          "routines",
+          "case-study"
+        ],
+        "apps": [
+          "Grok Bot",
+          "QuickBooks"
+        ],
+        "summary_zh": "作者研究 5 个用 Grok Bot 经营的生意，发现结构相近：只和一个主管 Bot 对话，由它向下派活；每个下属 Bot 只做一件事；有真实任务时才新增 Bot；用技能（SOP）、应用连接和定时报告训练每个 Bot；报告写清做了什么、为什么，再列要点。文中还列出从业者自称的服务报价和找第一个客户的办法，以及 SEO Bot 效果不佳、冷邮件回复率低等失败经验。最后给出照做清单，公开或花钱的动作由人批准。",
+        "summary_en": "Five Grok Bot businesses share one pattern: talk to one boss bot, one job per bot, add bots only when needed, train each with skills, connections and scheduled reports, and keep a human on public or paid actions.",
+        "verification_note_zh": "已读 X 长文正文。配图未查看。营业额、报价和效果均为从业者或作者转述，未核实。作者自称从事企业 AI 落地工作。未复现。",
+        "verification_note_en": "Article text read; images not viewed. Revenue, pricing and results are self-reported by operators or relayed by the author. Not reproduced."
+      }
+    },
+    {
+      "decision": "hold",
+      "reason": "长文正文仅到第3步，后续审批规则及周复查步骤未取得，全文不完整，待核验。",
+      "resource": {
+        "url": "https://x.com/vsachar/status/2130996061011591566",
+        "title": "Build a Lead Desk With Grok Bot in 40 Minutes",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "hold",
+      "reason": "文章提到8个提示词和7天计划，但可读内容在第6部分后截断；方法涉及本机执行路由，待核验。",
+      "resource": {
+        "url": "https://x.com/sboudis/status/2130969113472438469",
+        "title": "Stop Burning Grok Bot Budget on Heavy Work: Route Your Jobs Between 3 Tools in 15 Minutes",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "hold",
+      "reason": "健康问答 Bot 的详细演示仅在未观看的视频中；涉及健康信息，待核验。",
+      "resource": {
+        "url": "https://x.com/mtedlin/status/2131765074905706566",
+        "title": "AI After 50: build Dr. Bot, a health-question helper in Grok Bot",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "hold",
+      "reason": "模板和仓库链接称位于回复中，本轮未取得回复内容，待核验。",
+      "resource": {
+        "url": "https://x.com/BotMeetUps/status/2131582872083661144",
+        "title": "Open-source Grok Bot + Agent SDK templates for security questionnaires and vendor risk reviews",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "hold",
+      "reason": "模板库/MCP介绍所指站点未打开，模板内容和权限未核验。",
+      "resource": {
+        "url": "https://x.com/MikeysMolecules/status/2131582769054581173",
+        "title": "Shelf Library: 20 free Grok Bot templates and an MCP server",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "短帖只说把邮件转到 Grok Bot 的邮箱地址即可即时触发，没有给出设置步骤或更多细节。",
+      "resource": {
+        "url": "https://x.com/Texas_Twins_Dad/status/2131888346620387464",
+        "title": "Route emails to Grok Bot's email address for instant triggers",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "短帖说让 Bot 去 Grok Bot University 学习并自行更新设置，同时建议主人也去学，没有可执行步骤或提示词。",
+      "resource": {
+        "url": "https://x.com/Texas_Twins_Dad/status/2131899325387080113",
+        "title": "Send your Grok Bot to Grok Bot University, and study alongside it",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "作者介绍自己的账号定位，提到把 21 个 Bot 精简到 14 个，但没有给出具体的审计或设置方法。",
+      "resource": {
+        "url": "https://x.com/dtybuilds/status/2131671595420991511",
+        "title": "I built 21 AI agents, then cut them down to 14",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "建议放开非破坏性操作的权限，只在必要时通过 PagerDuty 呼叫，等于削弱审批；帖文同时面向 Claude、Codex 等工具，没有 Grok Bot 的具体配置方法。",
+      "resource": {
+        "url": "https://x.com/LifeOfShandi/status/2131669550471295085",
+        "title": "PagerDuty missed-call hack to avoid overnight permission waits",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "汇总 gbotranked.com 上 5 个他人分享的销售类模板并附评分，作者运营该排名站，属于模板目录汇编与推广，没有配置步骤。",
+      "resource": {
+        "url": "https://x.com/bugatsinho/status/2131765627790471222",
+        "title": "A Grok Bot drafts a reply to every new lead within minutes. A full AI sales team in 5 bots",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "主要内容是 10 个 GitHub 仓库清单和六个岗位名称，没有 Grok Bot 的具体配置步骤；第三方仓库未核验，演示视频未观看。",
+      "resource": {
+        "url": "https://x.com/AIDuckLabs/status/2131765436882526718",
+        "title": "6 Grok bots find trends: 10 free GitHub repos, one job per bot",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "中文帖为 0x_rody 英文帖 2131113054838362192 的翻译，内容是 Blender MCP 演示描述，没有连接或配置步骤，演示视频未观看；按翻译并入原作，原作本身也不构成教程。",
+      "resource": {
+        "url": "https://x.com/Minsi_AI/status/2131206460776603778",
+        "title": "一句提示词，Grok Bot 在 Blender 里建好并渲染赛博脊柱",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "官方团队成员发布新指南的公告，帖文只链接 learn.grok.com 的 20 条专业技巧指南并建议让 Bot 审计设置，没有具体方法；指南页面为前端渲染，本轮未读到正文。",
+      "resource": {
+        "url": "https://x.com/benln/status/2131029696729202784",
+        "title": "Grok Bot team collected 20 pro tips in a new guide",
+        "source": "x",
+        "platform": "x",
+        "collection_batch": "2026-12-13-daily-0900-review"
+      }
+    },
+    {
+      "decision": "reject",
+      "reason": "原作发布日期为2026-12-07，超出本轮72小时窗口；周日不执行14天回补。",
+      "resource": {
+        "source": "x",
+        "platform": "x",
+        "status": "alive",
+        "evidence": "author-reported",
+        "added": "2026-12-13",
+        "checked_at": "2026-12-13",
+        "collection_batch": "2026-12-13-daily-0900-review",
+        "id": "x-michael-fenech-household-seven-jobs",
+        "url": "https://x.com/Michael_Fenech_/status/2130051484339568884",
+        "title": "Here Are 7 Jobs I'd Give Grok Bot To Take The Pressure Off Raising Kids And Running A Household",
+        "author": "Michael_Fenech_",
+        "author_url": "https://x.com/Michael_Fenech_",
+        "lang": "en",
+        "published": "2026-12-07",
+        "categories": [
+          "recipes"
+        ],
+        "tags": [
+          "family",
+          "household",
+          "school-email",
+          "meal-planning",
+          "calendar",
+          "prompts",
+          "routine"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Google Calendar"
+        ],
+        "summary_zh": "给带娃家庭的 7 个 Grok Bot 用法，每项附可复制提示词：每周日检查未来 14 天家庭日历与学校通知的冲突；每周四规划 5 顿晚餐并按超市分区列购物清单；把学校邮件整理成按截止日排序的待办；每周五推荐周末活动；每周核对家庭用品存量；建家庭事务登记表记录账单和续费；每周日晚汇总一份两分钟能读完的简报。改日历和购买前都要先确认。",
+        "summary_en": "Seven household jobs for Grok Bot, each with a copyable prompt: calendar clashes, dinner plans, school-email actions, weekend ideas, supply checks, an admin register and a Sunday briefing.",
+        "verification_note_zh": "通过 2026-12-12 的同作者引用帖 2131898141196861871 找到本长文，已读长文全文（含 7 段提示词）。长文发布于 2026-12-07（UTC），早于本轮 72 小时窗口，但 state 与 resources.yaml 中均无此帖。配图未查看。作者长期发布 Grok Bot 提示词系列。未复现。",
+        "verification_note_en": "Found via the same author's 2026-12-12 quote post 2131898141196861871; full article with seven prompts read. Published 2026-12-07 UTC, before the 72h window, but absent from state and resources.yaml. Images not viewed. Not reproduced."
+      }
+    }
+  ],
+  "counting_note_zh": "附件的30项均有去向：9条建议收录、5条待核验、13条排除（含超出72小时的1条原作），3条转述/汇编去重。"
+}

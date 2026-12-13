@@ -1,0 +1,111 @@
+{
+  "batch_id": "2026-12-13-daily-0900-review",
+  "date": "2026-12-13",
+  "added": [
+    "x-akshay-aidev-gmail-promo-cleanup-prompt",
+    "x-vleytman-server-monitoring-webhooks",
+    "x-shahrzadafshar-beginners-ai-team-five-steps",
+    "x-shubhamsharma-task-to-routine-four-steps",
+    "x-carolinadill-airpods-mute-voice-call",
+    "x-dashinggdaniel-text-grok-bot-google-messages-rcs",
+    "x-dadbodwithbots-packing-travel-stylist-prompt",
+    "x-perlierely-carousel-content-workflow",
+    "x-horseglock-one-page-job-card"
+  ],
+  "updated": [],
+  "duplicates": [],
+  "held": [
+    {
+      "url": "https://x.com/vsachar/status/2130996061011591566",
+      "title": "Build a Lead Desk With Grok Bot in 40 Minutes",
+      "reason": "长文正文仅到第3步，后续审批规则及周复查步骤未取得，全文不完整，待核验。"
+    },
+    {
+      "url": "https://x.com/sboudis/status/2130969113472438469",
+      "title": "Stop Burning Grok Bot Budget on Heavy Work: Route Your Jobs Between 3 Tools in 15 Minutes",
+      "reason": "文章提到8个提示词和7天计划，但可读内容在第6部分后截断；方法涉及本机执行路由，待核验。"
+    },
+    {
+      "url": "https://x.com/mtedlin/status/2131765074905706566",
+      "title": "AI After 50: build Dr. Bot, a health-question helper in Grok Bot",
+      "reason": "健康问答 Bot 的详细演示仅在未观看的视频中；涉及健康信息，待核验。"
+    },
+    {
+      "url": "https://x.com/BotMeetUps/status/2131582872083661144",
+      "title": "Open-source Grok Bot + Agent SDK templates for security questionnaires and vendor risk reviews",
+      "reason": "模板和仓库链接称位于回复中，本轮未取得回复内容，待核验。"
+    },
+    {
+      "url": "https://x.com/MikeysMolecules/status/2131582769054581173",
+      "title": "Shelf Library: 20 free Grok Bot templates and an MCP server",
+      "reason": "模板库/MCP介绍所指站点未打开，模板内容和权限未核验。"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://x.com/seobetterhq/status/2131705871243817049",
+      "title": "How I Put 3 Guides Live in 13 Languages in 23 Days Using Grok Bot",
+      "reason": "商业推广账号发布的增长案例，流量数据为作者自报，缺少足够具体、可独立核对的操作步骤。"
+    },
+    {
+      "url": "https://x.com/UnseenShift/status/2130912710585958743",
+      "title": "You don't need staff to run a company anymore. You need one rule: the bot drafts, you approve.",
+      "reason": "与资料库已有多角色小企业 Bot 架构高度相近，新增可核验步骤有限。"
+    },
+    {
+      "url": "https://x.com/goon_crypto/status/2130992088674410620",
+      "title": "How to Turn Grok Bot Into Your Personal TradingView Analyst (Full Setup)",
+      "reason": "涉及 TradingView 回测和交易信号，但设置细节和绩效依据不足；金融自动化误导风险较高。"
+    },
+    {
+      "url": "https://x.com/ColeViaSol/status/2131583675733029129",
+      "title": "I studied 5 Grok Bot businesses. They all built the same org chart.",
+      "reason": "对五家企业的归纳属二手自述案例，与已收录的多 Bot 分工及审批架构重叠，缺少可独立核对的细节。"
+    },
+    {
+      "url": "https://x.com/Texas_Twins_Dad/status/2131888346620387464",
+      "title": "Route emails to Grok Bot's email address for instant triggers",
+      "reason": "短帖只说把邮件转到 Grok Bot 的邮箱地址即可即时触发，没有给出设置步骤或更多细节。"
+    },
+    {
+      "url": "https://x.com/Texas_Twins_Dad/status/2131899325387080113",
+      "title": "Send your Grok Bot to Grok Bot University, and study alongside it",
+      "reason": "短帖说让 Bot 去 Grok Bot University 学习并自行更新设置，同时建议主人也去学，没有可执行步骤或提示词。"
+    },
+    {
+      "url": "https://x.com/dtybuilds/status/2131671595420991511",
+      "title": "I built 21 AI agents, then cut them down to 14",
+      "reason": "作者介绍自己的账号定位，提到把 21 个 Bot 精简到 14 个，但没有给出具体的审计或设置方法。"
+    },
+    {
+      "url": "https://x.com/LifeOfShandi/status/2131669550471295085",
+      "title": "PagerDuty missed-call hack to avoid overnight permission waits",
+      "reason": "建议放开非破坏性操作的权限，只在必要时通过 PagerDuty 呼叫，等于削弱审批；帖文同时面向 Claude、Codex 等工具，没有 Grok Bot 的具体配置方法。"
+    },
+    {
+      "url": "https://x.com/bugatsinho/status/2131765627790471222",
+      "title": "A Grok Bot drafts a reply to every new lead within minutes. A full AI sales team in 5 bots",
+      "reason": "汇总 gbotranked.com 上 5 个他人分享的销售类模板并附评分，作者运营该排名站，属于模板目录汇编与推广，没有配置步骤。"
+    },
+    {
+      "url": "https://x.com/AIDuckLabs/status/2131765436882526718",
+      "title": "6 Grok bots find trends: 10 free GitHub repos, one job per bot",
+      "reason": "主要内容是 10 个 GitHub 仓库清单和六个岗位名称，没有 Grok Bot 的具体配置步骤；第三方仓库未核验，演示视频未观看。"
+    },
+    {
+      "url": "https://x.com/Minsi_AI/status/2131206460776603778",
+      "title": "一句提示词，Grok Bot 在 Blender 里建好并渲染赛博脊柱",
+      "reason": "中文帖为 0x_rody 英文帖 2131113054838362192 的翻译，内容是 Blender MCP 演示描述，没有连接或配置步骤，演示视频未观看；按翻译并入原作，原作本身也不构成教程。"
+    },
+    {
+      "url": "https://x.com/benln/status/2131029696729202784",
+      "title": "Grok Bot team collected 20 pro tips in a new guide",
+      "reason": "官方团队成员发布新指南的公告，帖文只链接 learn.grok.com 的 20 条专业技巧指南并建议让 Bot 审计设置，没有具体方法；指南页面为前端渲染，本轮未读到正文。"
+    },
+    {
+      "url": "https://x.com/Michael_Fenech_/status/2130051484339568884",
+      "title": "Here Are 7 Jobs I'd Give Grok Bot To Take The Pressure Off Raising Kids And Running A Household",
+      "reason": "原作发布日期为2026-12-07，超出本轮72小时窗口；周日不执行14天回补。"
+    }
+  ]
+}
