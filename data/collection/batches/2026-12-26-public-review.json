@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-26-public-review",
+  "collected_at": "2026-12-26",
+  "timezone": "Asia/Shanghai",
+  "discovery": [
+    "检索官方文档、GitHub、Reddit、YouTube 与中文社区；与现有资源和历史批次对照。",
+    "铁柱对话显示今日采集说明，但没有可见的 x-incremental-2026-12-26.json 下载附件，下载目录也未发现该文件。未处理 X 批次。",
+    "已打开 Reddit 原帖正文与可见作者回复；原帖具体发布时间未核实。"
+  ],
+  "candidates": [
+    {
+      "decision": "publish",
+      "reason": "作者描述目录维护与赞助邮件跟进的分工和人工决策点，原帖可读。",
+      "relevance": "Grok Bot 与邮箱及 Substack 通讯的运营案例。",
+      "verified_via": "page",
+      "review_title_zh": "用 Grok Bot 维护目录并跟进通讯赞助",
+      "resource": {
+        "id": "reddit-courtzsgd-directory-sponsor-workflow",
+        "url": "https://www.reddit.com/r/GrokBot/comments/1ynwsl3/grokbot_actually_made_me_200_its_real/",
+        "title": "GrokBot actually made me $200. It's real!",
+        "author": "CourtzSGD",
+        "author_url": "https://www.reddit.com/user/CourtzSGD/",
+        "source": "forum",
+        "platform": "reddit",
+        "lang": "en",
+        "added": "2026-12-26",
+        "checked_at": "2026-12-26",
+        "collection_batch": "2026-12-26-public-review",
+        "status": "alive",
+        "evidence": "author-reported",
+        "categories": [
+          "recipes"
+        ],
+        "tags": [
+          "directory",
+          "sponsorship",
+          "email",
+          "substack"
+        ],
+        "apps": [
+          "Grok Bot",
+          "Substack",
+          "Email"
+        ],
+        "summary_zh": "作者让 Grok Bot 为目录做日常维护、检查工具条目，寻找赞助商并用邮箱跟进报价；遇到仅赞助通讯的选择时询问本人。作者称获得一笔赞助，收益未核验。",
+        "summary_en": "The author describes a Grok Bot maintaining a directory, checking listings and following up on sponsorship pitches by email. It asked the owner about a newsletter-only offer. The reported sponsorship was not verified.",
+        "verification_note_zh": "已读 Reddit 原帖正文及作者可见回复；未取得确切发布日期。赞助收入与自动化效果为作者自述，未复现。邮件发送需保留人工审批。",
+        "verification_note_en": "Read the Reddit post and visible author replies; exact publication date not established. Sponsorship and automation results are author-reported and were not reproduced."
+      }
+    }
+  ]
+}

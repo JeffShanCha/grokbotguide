@@ -1,4 +1,32 @@
 # 外部收录：仅存原创摘要、链接、署名与核验记录，不存原文。
+- id: reddit-courtzsgd-directory-sponsor-workflow
+  url: https://reddit.com/r/GrokBot/comments/1ynwsl3/grokbot_actually_made_me_200_its_real
+  title: GrokBot actually made me $200. It's real!
+  author: CourtzSGD
+  author_url: https://www.reddit.com/user/CourtzSGD/
+  source: forum
+  platform: reddit
+  lang: en
+  added: 2026-12-26
+  checked_at: 2026-12-26
+  collection_batch: 2026-12-26-public-review
+  status: alive
+  evidence: author-reported
+  categories:
+    - recipes
+  tags:
+    - directory
+    - sponsorship
+    - email
+    - substack
+  apps:
+    - Grok Bot
+    - Substack
+    - Email
+  summary_zh: 作者让 Grok Bot 为目录做日常维护、检查工具条目，寻找赞助商并用邮箱跟进报价；遇到仅赞助通讯的选择时询问本人。作者称获得一笔赞助，收益未核验。
+  summary_en: The author describes a Grok Bot maintaining a directory, checking listings and following up on sponsorship pitches by email. It asked the owner about a newsletter-only offer. The reported sponsorship was not verified.
+  verification_note_zh: 已读 Reddit 原帖正文及作者可见回复；未取得确切发布日期。赞助收入与自动化效果为作者自述，未复现。邮件发送需保留人工审批。
+  verification_note_en: Read the Reddit post and visible author replies; exact publication date not established. Sponsorship and automation results are author-reported and were not reproduced.
 - source: x
   platform: x
   status: alive
